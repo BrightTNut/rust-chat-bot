@@ -1,0 +1,17 @@
+[package]
+name = "chat-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenv = "0.15.0"
+serde_json = "1.0.148"
+# For making HTTP requests
+tokio = { version = "1.49.0", features = ["full"] } # Async runtime
+serde = { version = "1.0.228", features = [
+    "derive",
+] }
+reqwest = { version = "0.13.1", features = [
+    "json",
+    "stream",
+] } 
